@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 250 250 250;
+    --foreground: 24 24 27;
+    --card: 255 255 255;
+    --muted: 113 113 122;
+    --border: 228 228 231;
+    --primary: 124 58 237;
+    --primary-foreground: 255 255 255;
+    --ring: 139 92 246;
+  }
+
+  .dark {
+    --background: 9 9 11;
+    --foreground: 250 250 250;
+    --card: 24 24 27;
+    --muted: 161 161 170;
+    --border: 39 39 42;
+    --primary: 139 92 246;
+    --primary-foreground: 255 255 255;
+    --ring: 167 139 250;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply min-h-screen bg-[rgb(var(--background))] text-[rgb(var(--foreground))];
+  }
+}
